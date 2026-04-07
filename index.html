@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Futuristic Creative Professional</title>
+    <meta name="description"
+        content="Personal portfolio of a modern developer specializing in high-end web applications and UI/UX design.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!-- Creative Canvas Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Header / Navbar -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo text-gradient">ADIL</a>
+            <nav class="nav-links">
+                <a href="#hero">Home</a>
+                <a href="#about">About</a>
+                <a href="#skill">Skills</a>
+                <a href="#projects">Work</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <a href="#contact" class="btn btn-outline" style="padding: 0.5rem 1.5rem;">Hire Me</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="section reveal">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="hero-subtitle">Hello, I'm MUHAMMED ADIL</span>
+                    <h1 class="text-gradient">Building the Future of Digital Experiences.</h1>
+                    <p class="hero-description"
+                        style="font-size: 1.25rem; color: var(--text-muted); margin-top: var(--space-sm); max-width: 600px;">
+                        A full-stack developer and creative designer dedicated to crafting immersive, high-performance
+                        web applications with a focus on cutting-edge aesthetics and user-centric logic.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="Adil's CV.pdf" class="btn btn-outline">Download CV</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Professional Bento Section (About + Skills) -->
+        <section id="about" class="section reveal">
+            <div class="container overflow-visible">
+                <div class="bento-grid">
+                    <!-- Bio Tile -->
+                    <div class="glass-card bento-item bento-about">
+                        <div class="profile-img-container" style="max-width: 150px; margin-bottom: var(--space-sm);">
+                            <img src="images/adilphoto.jpg" alt="MUHAMMED ADIL">
+                        </div>
+                        <h2 class="text-gradient">The Creative Story</h2>
+                        <p>
+                            Based in the digital frontier, I bridge the gap between complex backend logic and stunning
+                            frontend design. I approach every project with a unique blend of technical precision and
+                            artistic vision.
+                        </p>
+                    </div>
+
+                    <!-- Stats Tile -->
+
+
+                    <!-- Skills 1 (Frontend) -->
+                    <div class="glass-card bento-item bento-skills-1">
+                        <div class="skill-circle-container">
+                            <div class="skill-circle">
+                                <svg viewBox="0 0 100 100">
+                                    <circle class="bg" cx="50" cy="50" r="40"></circle>
+                                    <circle class="progress" cx="50" cy="50" r="40" style="stroke-dashoffset: 25;">
+                                    </circle>
+                                </svg>
+                                <span
+                                    style="position: absolute; top:50%; left:50%; transform:translate(-50%,-50%); font-weight:800; font-size:0.8rem;">90%</span>
+                            </div>
+                            <span style="font-weight:600; font-size:0.9rem;">Frontend</span>
+                            <div class="skill-list" style="justify-content: center; margin-top: 5px;">
+                                <span class="skill-tag" style="font-size: 0.65rem;">HTML</span>
+                                <span class="skill-tag" style="font-size: 0.65rem;">CSS</span>
+                                <span class="skill-tag" style="font-size: 0.65rem;">JS</span>
+                                <span class="skill-tag" style="font-size: 0.65rem;">React</span>
+                                <span class="skill-tag" style="font-size: 0.65rem;">Tailwind</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skills 2 (Backend) -->
+                    <div class="glass-card bento-item bento-skills-2">
+                        <div class="skill-circle-container">
+                            <div class="skill-circle">
+                                <svg viewBox="0 0 100 100">
+                                    <circle class="bg" cx="50" cy="50" r="40"></circle>
+                                    <circle class="progress" cx="50" cy="50" r="40" style="stroke-dashoffset: 50;">
+                                    </circle>
+                                </svg>
+                                <span
+                                    style="position: absolute; top:50%; left:50%; transform:translate(-50%,-50%); font-weight:800; font-size:0.8rem;">80%</span>
+                            </div>
+                            <span style="font-weight:600; font-size:0.9rem;">Backend</span>
+                            <div class="skill-list" style="justify-content: center; margin-top: 5px;" id="skill">
+                                <span class="skill-tag" style="font-size: 0.65rem;">Node</span>
+                                <span class="skill-tag" style="font-size: 0.65rem;">Express</span>
+                                <span class="skill-tag" style="font-size: 0.65rem;">MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Soft Skills Tile -->
+                    <div class="glass-card bento-item bento-soft"
+                        style="display: flex; flex-direction: column; justify-content: center;">
+                        <h3 style="font-size: 1.1rem; margin-bottom: 10px; color: var(--accent-primary);">Core
+                            Competencies</h3>
+                        <div class="skill-list">
+                            <span class="skill-tag">💡 Problem Solving</span>
+                            <span class="skill-tag">🐞 Debugging</span>
+                            <span class="skill-tag">⚡ Performance Optimization</span>
+                            <span class="skill-tag">🧠 Critical Thinking</span>
+                            <span class="skill-tag">🤝 Team Collaboration</span>
+                        </div>
+                    </div>
+
+                    <!-- Tools Tile -->
+                    <div class="glass-card bento-item bento-tools"
+                        style="display: flex; flex-direction: column; justify-content: center;">
+                        <h3 style="font-size: 1.1rem; margin-bottom: 10px; color: var(--accent-primary);">Developer
+                            Arsenal</h3>
+                        <div class="skill-list">
+                            <span class="skill-tag">🐙 GitHub</span>
+                            <span class="skill-tag">🧠 VS Code</span>
+                            <span class="skill-tag">🚀 Vercel</span>
+                        </div>
+                    </div>
+
+                    <!-- Learning Tile -->
+                    <div class="glass-card bento-item bento-learning"
+                        style="display: flex; align-items: center; gap: var(--space-sm);">
+                        <div style="font-size: 1.5rem;">🔭</div>
+                        <div>
+                            <h3 style="font-size: 1rem; color: var(--accent-primary);">Currently Exploring</h3>
+                            <p style="font-size: 0.85rem; color: var(--text-muted);">Agentic AI Systems & Decentralized
+                                Architecture</p>
+                        </div>
+                    </div>
+
+                    <!-- CTA Tile -->
+                    <div class="glass-card bento-item bento-cta"
+                        style="display: flex; align-items: center; justify-content: space-between;">
+                        <div>
+                            <h3>Let's Collaborate</h3>
+                            <p style="font-size: 0.9rem; color: var(--text-muted);">Ready for your next big project?</p>
+                        </div>
+                        <a href="#contact" class="btn btn-primary" style="padding: 0.75rem 1.5rem;">Get in Touch</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section reveal">
+            <div class="container">
+                <h2 class="text-gradient" style="text-align: center;">Featured Works</h2>
+                <div class="grid">
+                    <!-- Project 1 -->
+                    <div class="glass-card project-card">
+                        <img src="images/Screenshot 2026-04-07 125602.png" alt="House Rent Prediction"
+                            class="project-img">
+                        <h3>HOUSE RENT PREDICTION</h3>
+                        <p>An advanced machine learning model developed to predict urban house rental prices based on
+                            location, amenities, and market trends.</p>
+                        <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: var(--space-sm);">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">Scikit-Learn</span>
+                            <span class="skill-tag">Flask</span>
+                        </div>
+                        <a href="https://github.com/muhammed-adil-c/HOUSE-RENT-PREDICTION.git" class="btn btn-outline"
+                            style="width: 100%; text-align: center;">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section reveal">
+            <div class="container">
+                <div class="glass-card contact-container">
+                    <h2 class="text-gradient" style="text-align: center; margin-bottom: var(--space-sm);">Start a
+                        Conversation</h2>
+                    <p style="text-align: center; color: var(--text-muted); margin-bottom: var(--space-md);">Have a
+                        project in mind? Let's build something extraordinary together.</p>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="Email address" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="section">
+        <div class="container">
+            <p>&copy; 2026 MUHAMMED ADIL. Designed with <span style="color: var(--accent-primary);">precision</span> &
+                <span style="color: var(--accent-secondary);">creativity</span>.
+            </p>
+            <div class="social-links"
+                style="margin-top: 1rem; font-size: 1.5rem; display: flex; justify-content: center; gap: 1.5rem;">
+                <!-- Placeholder icons (actual icons would use FA classes) -->
+                <a href="#" style="color: var(--accent-primary);">G</a>
+                <a href="#" style="color: var(--accent-primary);">L</a>
+                <a href="#" style="color: var(--accent-primary);">T</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Header scroll effect
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-links a');
+
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (pageYOffset >= sectionTop - 150) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').includes(current)) {
+                    link.classList.add('active');
+                }
+            });
+
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.15
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // --- CREATIVE MOUSE LOGIC ---
+        const dot = document.querySelector('.cursor-dot');
+        const outline = document.querySelector('.cursor-outline');
+        const starContainer = document.body;
+
+        let mouseX = 0;
+        let mouseY = 0;
+        let outlineX = 0;
+        let outlineY = 0;
+
+        window.addEventListener('mousemove', (e) => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+
+            dot.style.left = `${mouseX}px`;
+            dot.style.top = `${mouseY}px`;
+
+            // Spawn Hex Fragment
+            createHexFragment(mouseX, mouseY);
+        });
+
+        function createHexFragment(x, y) {
+            const hex = document.createElement('span');
+            hex.classList.add('hex-fragment');
+            hex.style.left = `${x}px`;
+            hex.style.top = `${y}px`;
+
+            const size = Math.random() * 12 + 8;
+            hex.style.width = `${size}px`;
+            hex.style.height = `${size}px`;
+
+            // Random digital dispersal physics
+            const destX = (Math.random() - 0.5) * 150;
+            const destY = (Math.random() - 0.5) * 150;
+
+            starContainer.appendChild(hex);
+
+            setTimeout(() => {
+                hex.style.transform = `translate(${destX}px, ${destY}px) rotate(${Math.random() * 360}deg) scale(0)`;
+                hex.style.opacity = '0';
+            }, 10);
+
+            setTimeout(() => {
+                hex.remove();
+            }, 1000);
+        }
+
+        // Smooth outline follow
+        function animateCursor() {
+            let distX = mouseX - outlineX;
+            let distY = mouseY - outlineY;
+
+            outlineX = outlineX + distX * 0.15;
+            outlineY = outlineY + distY * 0.15;
+
+            outline.style.left = `${outlineX}px`;
+            outline.style.top = `${outlineY}px`;
+
+            requestAnimationFrame(animateCursor);
+        }
+        animateCursor();
+
+        // Cursor hover states
+        const interactiveElements = document.querySelectorAll('a, button, input, textarea, .glass-card');
+        interactiveElements.forEach(el => {
+            el.addEventListener('mouseenter', () => document.body.classList.add('cursor-hover'));
+            el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-hover'));
+        });
+
+        // Magnetic Buttons
+        const magneticButtons = document.querySelectorAll('.btn, .glass-card');
+        magneticButtons.forEach(btn => {
+            btn.addEventListener('mousemove', (e) => {
+                const rect = btn.getBoundingClientRect();
+                const x = e.clientX - rect.left - rect.width / 2;
+                const y = e.clientY - rect.top - rect.height / 2;
+
+                btn.style.transform = `translate(${x * 0.15}px, ${y * 0.15}px)`;
+            });
+
+            btn.addEventListener('mouseleave', () => {
+                btn.style.transform = `translate(0, 0)`;
+            });
+        });
+
+        // Magnetic Hero Text
+        const heroTitle = document.querySelector('#hero h1');
+        const heroSubtitle = document.querySelector('.hero-subtitle');
+        const heroDesc = document.querySelector('.hero-description');
+
+        window.addEventListener('mousemove', (e) => {
+            const x = (e.clientX - window.innerWidth / 2) / 50;
+            const y = (e.clientY - window.innerHeight / 2) / 50;
+
+            heroTitle.style.transform = `translate(${x}px, ${y}px)`;
+            heroSubtitle.style.transform = `translate(${x * 0.5}px, ${y * 0.5}px)`;
+            heroDesc.style.transform = `translate(${x * 0.2}px, ${y * 0.2}px)`;
+        });
+
+        // --- MATRIX DIGITAL RAIN ---
+        const canvas = document.getElementById('particle-canvas');
+        const ctx = canvas.getContext('2d');
+
+        let columns = 0;
+        const fontSize = 16;
+        let drops = [];
+        const chars = "0101{}[]/*<>_#@&$%".split("");
+
+        function initMatrix() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            columns = Math.floor(canvas.width / fontSize);
+            drops = [];
+            for (let i = 0; i < columns; i++) {
+                drops[i] = Math.random() * -100;
+            }
+        }
+
+        function drawMatrix() {
+            // Slight fade effect to create trails
+            ctx.fillStyle = "rgba(5, 5, 8, 0.1)";
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            ctx.fillStyle = "#ff4d4d"; // Light Red
+            ctx.font = fontSize + "px 'Courier New'";
+
+            for (let i = 0; i < drops.length; i++) {
+                const text = chars[Math.floor(Math.random() * chars.length)];
+                ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+
+                if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
+                    drops[i] = 0;
+                }
+                drops[i]++;
+            }
+        }
+
+        window.addEventListener('resize', initMatrix);
+        initMatrix();
+
+        function matrixLoop() {
+            drawMatrix();
+            setTimeout(() => requestAnimationFrame(matrixLoop), 30);
+        }
+        matrixLoop();
+
+        // Form submission (placeholder)
+        const form = document.getElementById('contact-form');
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Thank you! Your message has been sent (simulated).');
+            form.reset();
+        });
+    </script>
+</body>
+
+</html>
